@@ -2,6 +2,7 @@ import { COMPANIES, SUGGESTIONS } from '../config'
 import { useChat } from '../hooks/useChat'
 import type { Company } from '../types'
 import { Composer } from './Composer'
+import { Footer } from './Footer'
 import { Header } from './Header'
 import { MessageList } from './MessageList'
 import { Welcome } from './Welcome'
@@ -65,6 +66,8 @@ export function ChatWindow({ company, onCompanyChange }: ChatWindowProps) {
 
         <p className="disclaimer">AI assistant. Rent and availability come live from the leasing system.</p>
       </main>
+
+      <Footer />
     </div>
   )
 }

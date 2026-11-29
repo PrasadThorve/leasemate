@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { ApiError, fetchActivity } from '../api'
 import { COMPANIES, HANDOFF_REASONS, STATUS_LABELS } from '../config'
 import type { ActivityResponse } from '../types'
+import { Footer } from './Footer'
 
 /** Leasing office dashboard (/admin): what the AI agent did. Read-only, one company at a time. */
 export function AdminPage({ onSignOut }: { onSignOut: () => void }) {
@@ -207,6 +208,8 @@ export function AdminPage({ onSignOut }: { onSignOut: () => void }) {
           </div>
         </section>
       </main>
+
+      <Footer />
     </div>
   )
 }

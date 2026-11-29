@@ -57,7 +57,7 @@ textarea {
 /* ---------- Page layout: top bar + cream stage holding the chat card ---------- */
 .app {
   display: grid;
-  grid-template-rows: auto 1fr;
+  grid-template-rows: auto 1fr auto; /* top bar, stage, footer */
   height: 100dvh;
 }
 
@@ -518,6 +518,31 @@ button:focus-visible {
   color: var(--text-muted);
   font-size: 0.75rem;
   text-align: center;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 8px 16px 14px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.footer a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 3px;
+}
+
+.footer a:hover {
+  color: var(--burgundy);
+  text-decoration-color: currentColor;
+}
+
+.footer-heart {
+  color: var(--red);
 }
 
 /* ---------- Leasing office dashboard (/admin) ---------- */
